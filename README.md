@@ -10,7 +10,7 @@ I like building things that work beyond the notebook: reliable software, data-in
 | --- | --- |
 | [Verifiable LLM Agents for Quantitative Finance](https://github.com/Yuvaraaj-Shaan-Rajput/quant-finance-llm-agents) | A team research project on agent reliability and self-correction. My contributions include the experimental harness, three independent financial verifiers, statistical analysis and an interactive evaluation dashboard. |
 | [Global CO₂ Emissions Analysis](https://github.com/iMeet07/global-co2-emissions-analysis) | A graduate team project analyzing ~2,640 country-year observations using regression, clustering and time-series forecasting. Ridge achieved a test RMSE of 0.5989 and R² of 0.9891 in the project's chronological evaluation. |
-| Tool-Augmented LLM Application | A coursework project combining FAISS-based document retrieval, geocoding and calculation tools through a structured dispatcher. |
+| [Tool-Augmented RAG Engine](https://github.com/Yuvaraaj-Shaan-Rajput/tool-augmented-rag-engine) | A standalone Python prototype based on my coursework, with FAISS semantic retrieval, validated tool execution, geocoding and reproducible evaluation. Verified with 31 local tests and passing GitHub Actions CI; live LLM integration remains untested. |
 
 ### Technical background
 
