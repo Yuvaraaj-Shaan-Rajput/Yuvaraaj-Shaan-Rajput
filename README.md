@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Aviral Chanchal
 
-<!--
-**Yuvaraaj-Shaan-Rajput/Yuvaraaj-Shaan-Rajput** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software engineer pursuing an M.S. in Data Science at Stony Brook University, New York. Before graduate school, I spent nearly four years at Tata Consultancy Services working on enterprise data migration, cloud infrastructure and production data pipelines.
 
-Here are some ideas to get you started:
+I like building things that work beyond the notebook: reliable software, data-intensive applications and AI systems that can be evaluated and debugged. I'm currently interested in LLM reliability, information retrieval, machine learning and backend engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Selected work
+
+| Project | What it's about |
+| --- | --- |
+| [Verifiable LLM Agents for Quantitative Finance](https://github.com/Yuvaraaj-Shaan-Rajput/quant-finance-llm-agents) | A team research project on agent reliability and self-correction. My contributions include the experimental harness, three independent financial verifiers, statistical analysis and an interactive evaluation dashboard. |
+| Global CO₂ Emissions Analysis | A graduate team project comparing statistical models, clustering methods and time-series forecasting approaches using country-year data. |
+| Tool-Augmented LLM Application | A coursework project combining FAISS-based document retrieval, geocoding and calculation tools through a structured dispatcher. |
+
+### Technical background
+
+- **Programming:** Python, SQL, R, C#, C++
+- **AI & machine learning:** scikit-learn, PyTorch, FAISS, LLM APIs, statistical modeling
+- **Cloud & data systems:** Azure, Azure Data Factory, Databricks, Snowflake, Oracle
+- **Development:** Git, Linux, Docker, .NET
+
+### Research & teaching
+
+- First author of [A Modern Comparison of ML Algorithms for Cardiovascular Disease Prediction](https://doi.org/10.1109/ICRITO51393.2021.9596228), IEEE ICRITO 2021.
+- Teaching Assistant for IAE 101 at Stony Brook University, supporting an undergraduate course with approximately 450 students.
+
+I'm exploring full-time software engineering, AI/ML engineering and data science opportunities for 2027.
+
+[LinkedIn](https://www.linkedin.com/in/aviralchanchal/)
