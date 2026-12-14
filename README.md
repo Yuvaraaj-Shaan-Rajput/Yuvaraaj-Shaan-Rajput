@@ -4,6 +4,8 @@ I'm a software engineer pursuing an M.S. in Data Science at Stony Brook Universi
 
 I like building things that work beyond the notebook: reliable software, data-intensive applications and AI systems that can be evaluated and debugged. I'm currently interested in LLM reliability, information retrieval, machine learning and backend engineering.
 
+[**Personal portfolio**](https://aviral-portfolio-vercel.vercel.app/)
+
 ### Selected work
 
 | Project | What it's about |
